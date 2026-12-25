@@ -9,15 +9,15 @@
     font-size: 16px;
   }
   table.middle {
-    border-collapse: collapse;
-    width: 90%;
-    margin: 0 auto 30px auto;
-  }
-  table.middle td {
-    border: 1px solid #000;
-    padding: 2px;
-    height: 20px;
-  }
+  border-collapse: separate;
+  border-spacing: 2px;
+  width: 90%;
+  margin: 0 auto 30px auto;
+}
+table.middle td {
+  border: 1px solid #000;
+  height: 20px;
+}da 
   /* Table 1 alignment */
   #table-1 td:first-child { text-align: left; }
   #table-1 tr.center td { text-align: center; }
@@ -66,33 +66,37 @@
 </table>
 
 <!-- TABLE 2 - CORRECTED -->
-<table class="middle" id="table-2">
+
+		<table class="middle" id="table-2">
   <tr>
-    <td id="t21" colspan="6">&nbsp;</td>
+    <td id="t21" colspan="6"></td>
   </tr>
   <tr>
-    <td id="t21" rowspan="3"></td><td></td><td></td><td></td><td></td><td></td>
+    <td rowspan="4"></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
   </tr>
   <tr>
     <td></td>
-	  <td id="t21" colspan="3"></td>
-	  <td></td>
+    <td colspan="3" rowspan="2"></td>
+    <td></td>
   </tr>
   <tr>
-     <td></td>
-	  <td id="t21" colspan="3"></td>
-	  <td></td>
+    <td></td>
+    <td></td>
   </tr>
-	<tr>
-		<td></td>
-		<td></td>
-		<td></td>
-		<td></td>
-		<td></td>
-		<td></td>
-	</tr>
   <tr>
-    <td id="t21" colspan="6"></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="6"></td>
   </tr>
 </table>
 <table class="middle" id="table-3">
